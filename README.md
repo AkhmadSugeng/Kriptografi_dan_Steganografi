@@ -90,7 +90,7 @@ Gunakan akun berikut setelah database berhasil diimpor:
 | Username | `admin` |
 | Password | `admin123` |
 
-Akun tersebut merupakan akun demonstrasi untuk menjalankan aplikasi secara lokal. Jangan menggunakan kredensial demo untuk layanan yang dipublikasikan ke internet.
+Akun tersebut merupakan akun demonstrasi untuk menjalankan aplikasi secara lokal.
 
 ## 5. Persyaratan Menjalankan Aplikasi
 
@@ -130,8 +130,6 @@ C:\xampp\htdocs\Sistem Pengelolaan Data Mahasiswa
 4. Biarkan format file sebagai SQL.
 5. Klik **Import** atau **Go** di bagian bawah halaman.
 6. Setelah berhasil, database bernama `db_mahasiswa_xor` akan dibuat bersama tabel `users` dan `mahasiswa` serta akun administrator demo.
-
-File `database.sql` adalah dump database yang disertakan untuk kebutuhan pengumpulan tugas. Tidak perlu membuat database atau tabel secara manual sebelum mengimpornya.
 
 ### Langkah 4 — Periksa konfigurasi database
 
